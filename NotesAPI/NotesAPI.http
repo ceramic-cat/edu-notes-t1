@@ -1,0 +1,16 @@
+@NotesAPI_HostAddress = https://localhost:7026
+
+GET {{NotesAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+POST {{NotesAPI_HostAddress}}/api/notes
+Content-Type: application/json
+
+{
+  "Title": "Test1",
+  "Description": "Content"
+}
+
+###
